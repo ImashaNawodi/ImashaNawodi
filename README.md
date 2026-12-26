@@ -1,44 +1,54 @@
-<h1 align="center">Hi 👋, I'm Imasha Nawodi</h1>
-<h3 align="center">Computer Engineering Undergraduate | AI/ML Enthusiast</h3>
+# Hi 👋, I'm Imasha Nawodi
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=imashanawodi&label=Profile%20views&color=0e75b6&style=flat" alt="imashanawodi" />
-</p>
+\<h3 align="center">Software Engineer | Full-Stack Developer | AI/ML Enthusiast\</h3>
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=imashanawodi" alt="imashanawodi" />
-  </a>
-</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=ImashaNawodi&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=ImashaNawodi\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" /> \</p>
 
-- 🔭 I’m currently working on **Multi-Agent Depression Detection and Therapy System**  
-- 🌱 I’m currently learning **Artificial Intelligence (AI)** and **Machine Learning (ML)**  
-- 👩‍💻 Former **Software Engineer Intern**  
-- 💬 Ask me about **React, Node.js, and MERN Stack Development**  
-- 📫 How to reach me: **imashanaw1999@gmail.com**  
-- 🌐 Check out my portfolio: [https://portfolio-website-imasha.vercel.app/](https://portfolio-website-imasha.vercel.app/)  
+\<p align="center">   \<a href="[https://github.com/ryo-ma/github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy)">     \<img src="[https://github-profile-trophy.vercel.app/?username=ImashaNawodi&theme=algolia&no-frame=true&no-bg=true&margin-w=4](https://github-profile-trophy.vercel.app/?username=ImashaNawodi\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=4)" alt="GitHub Trophies" />   \</a> \</p>
+
+## 👩‍💻 About Me
+
+- 🎓 Computer Engineering Graduate from the **University of Ruhuna, Sri Lanka**.
+- 💻 Former **Software Engineer Intern** with hands-on software development experience.
+- 🔭 Currently developing an **Inventory Management System for Adhi Mobile Planet**.
+- 🌱 Exploring **Artificial Intelligence, Machine Learning, and Full-Stack Development**.
+- ⚙️ Experienced in building web applications using **React, Node.js, Java, and Spring Boot**.
+- 💡 Interested in developing scalable applications and solving real-world problems through technology.
+- 📫 Reach me at [**imashanaw1999@gmail.com**](mailto\:imashanaw1999@gmail.com).
+- 🌐 Portfolio: [Visit My Portfolio](https://portfolio-website-imasha.vercel.app/)
+
+## 🚀 Featured Project
+
+### Adhi Mobile Planet – Inventory Management System
+
+A full-stack inventory management application designed to manage products, stock operations, and inventory transactions.
+
+**Key Features:**
+
+- Product and inventory management.
+- Stock-in and stock-out operations.
+- Real-time inventory updates.
+- Low-stock detection and monitoring.
+- Transaction history and tracking.
+- Dashboard analytics and sales reports.
+- Secure authentication and account management.
+
+**Technologies:** React, Java, Spring Boot, PostgreSQL, REST APIs.
+
+## 🤝 Connect With Me
+
+\<p align="left">   \<a href="mailto\:imashanaw1999\@gmail.com">     \<img src="[https://img.icons8.com/color/48/gmail-new.png](https://img.icons8.com/color/48/gmail-new.png)" alt="Gmail" width="40" height="40"/>   \</a>   \<a href="[https://www.linkedin.com/in/imasha-nawodi-19a31b212/](https://www.linkedin.com/in/imasha-nawodi-19a31b212/)" target="\_blank">     \<img src="[https://img.icons8.com/color/48/linkedin.png](https://img.icons8.com/color/48/linkedin.png)" alt="LinkedIn" width="40" height="40"/>   \</a>   \<a href="[https://portfolio-website-imasha.vercel.app/](https://portfolio-website-imasha.vercel.app/)" target="\_blank">     \<img src="[https://img.icons8.com/color/48/domain.png](https://img.icons8.com/color/48/domain.png)" alt="Portfolio" width="40" height="40"/>   \</a>   \<a href="[https://github.com/ImashaNawodi](https://github.com/ImashaNawodi)" target="\_blank">     \<img src="[https://img.icons8.com/fluency/48/github.png](https://img.icons8.com/fluency/48/github.png)" alt="GitHub" width="40" height="40"/>   \</a> \</p>
+
+## 🛠️ Languages and Tools
+
+\<p align="left">   \<a href="[https://www.java.com/](https://www.java.com/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" width="45" height="45" alt="Java"/>\</a>   \<a href="[https://spring.io/projects/spring-boot](https://spring.io/projects/spring-boot)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg)" width="45" height="45" alt="Spring Boot"/>\</a>   \<a href="[https://react.dev/](https://react.dev/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg)" width="45" height="45" alt="React"/>\</a>   \<a href="[https://nodejs.org/](https://nodejs.org/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg)" width="45" height="45" alt="Node.js"/>\</a>   \<a href="[https://expressjs.com/](https://expressjs.com/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg)" width="45" height="45" alt="Express"/>\</a>   \<a href="[https://www.mongodb.com/](https://www.mongodb.com/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg)" width="45" height="45" alt="MongoDB"/>\</a>   \<a href="[https://www.mysql.com/](https://www.mysql.com/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg)" width="45" height="45" alt="MySQL"/>\</a>   \<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" width="45" height="45" alt="JavaScript"/>\</a>   \<a href="[https://www.w3.org/html/](https://www.w3.org/html/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg)" width="45" height="45" alt="HTML5"/>\</a>   \<a href="[https://www.w3.org/Style/CSS/](https://www.w3.org/Style/CSS/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg)" width="45" height="45" alt="CSS3"/>\</a>   \<a href="[https://getbootstrap.com/](https://getbootstrap.com/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original-wordmark.svg)" width="45" height="45" alt="Bootstrap"/>\</a>   \<a href="[https://tailwindcss.com/](https://tailwindcss.com/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg)" width="45" height="45" alt="Tailwind CSS"/>\</a>   \<a href="[https://www.python.org/](https://www.python.org/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" width="45" height="45" alt="Python"/>\</a>   \<a href="[https://git-scm.com/](https://git-scm.com/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg)" width="45" height="45" alt="Git"/>\</a>   \<a href="[https://www.docker.com/](https://www.docker.com/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg)" width="45" height="45" alt="Docker"/>\</a>   \<a href="[https://www.postman.com/](https://www.postman.com/)">\<img src="[https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg](https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg)" width="45" height="45" alt="Postman"/>\</a>   \<a href="[https://www.figma.com/](https://www.figma.com/)">\<img src="[https://www.vectorlogo.zone/logos/figma/figma-icon.svg](https://www.vectorlogo.zone/logos/figma/figma-icon.svg)" width="45" height="45" alt="Figma"/>\</a> \</p>
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=ImashaNawodi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=ImashaNawodi\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats"/>   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ImashaNawodi&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ImashaNawodi\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=ImashaNawodi&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ImashaNawodi\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
 
 ---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="mailto:imashanaw1999@gmail.com"><img src="https://img.icons8.com/color/48/000000/gmail--v1.png" width="40" height="40"/></a>
-  <a href="https://linkedin.com/in/imasha-nawodi" target="blank"><img src="https://img.icons8.com/color/48/000000/linkedin.png" width="40" height="40"/></a>
-  <a href="https://portfolio-website-imasha.vercel.app/" target="blank"><img src="https://img.icons8.com/color/48/000000/domain.png" width="40" height="40"/></a>
-</p>
-
----
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=imashanawodi&show_icons=true&locale=en&layout=compact" alt="Top Languages" style="margin-right:20px;" />
-  <img src="https://github-readme-stats.vercel.app/api?username=imashanawodi&show_icons=true&locale=en" alt="GitHub Stats" />
-</p>
-
-
-
-
+\<p align="center">   \<b>Building solutions, learning continuously, and growing through technology. 🚀\</b> \</p>
